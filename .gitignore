@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+.pytest_cache/
+
+# Large model checkpoints & bulk 3D volumes (>100 MB GitHub limit)
+*.pth
+*.pt
+*.nii
+*.nii.gz
+outputs/checkpoints/
+outputs/segmentations/
+outputs/visualizations/
+
+# OS / Editor
+.DS_Store
+Thumbs.db

@@ -1,0 +1,9 @@
+================================================================
+  DAMCA U-Net (DAMCAUNet3D) - Execution Timing Report
+================================================================
+  Pure Training Time (Train Only) : 16h 31m 20s (59480.61s)
+  Total Validation Time           : 13h 31m 29s (48689.02s)
+  Total Wall-Clock Runtime        : 41h 14m 58s (148498.66s)
+  Val Per-Volume Inference Time   : 21.9532 sec/vol
+  Test Per-Volume Inference Time  : 144.2043 sec/vol
+================================================================

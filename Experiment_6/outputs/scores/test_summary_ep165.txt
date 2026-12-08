@@ -1,0 +1,26 @@
+==========================================================
+  DAMCA U-Net (DAMCAUNet3D) | TEST | Epoch 165
+==========================================================
+  Mean_Dice                               : 0.9159
+  Mean_Bone_Dice                          : 0.9867
+  Mean_Cartilage_Dice                     : 0.8687
+  Mean_IoU                                : 0.8523
+  Mean_Precision                          : 0.9086
+  Mean_Recall                             : 0.9275
+  HD95_mm                                 : 0.9057
+  Dice_Femur                              : 0.9868
+  IoU_Femur                               : 0.9740
+  HD95_Femur                              : 0.9162
+  Dice_Femoral Cart.                      : 0.8952
+  IoU_Femoral Cart.                       : 0.8112
+  HD95_Femoral Cart.                      : 0.8212
+  Dice_Tibia                              : 0.9865
+  IoU_Tibia                               : 0.9735
+  HD95_Tibia                              : 0.8697
+  Dice_Tib. Med. Cart.                    : 0.8469
+  IoU_Tib. Med. Cart.                     : 0.7383
+  HD95_Tib. Med. Cart.                    : 0.9240
+  Dice_Tib. Lat. Cart.                    : 0.8638
+  IoU_Tib. Lat. Cart.                     : 0.7643
+  HD95_Tib. Lat. Cart.                    : 0.9975
+==========================================================
